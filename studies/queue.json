@@ -217,7 +217,7 @@
   },
   {
     "n": 19,
-    "status": "todo",
+    "status": "done",
     "topic": "batching",
     "title": "Order Batching in Order Picking Warehouses: A Survey of Solution Approaches",
     "authors": "S. Henn, S. Koch, G. Wäscher",
