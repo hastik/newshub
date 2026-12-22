@@ -205,7 +205,7 @@
   },
   {
     "n": 18,
-    "status": "todo",
+    "status": "done",
     "topic": "sortation-putwall",
     "title": "Manual order consolidation with put walls: the batched order bin sequencing problem",
     "authors": "N. Boysen, K. Stephan, F. Weidinger",
