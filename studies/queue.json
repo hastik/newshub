@@ -49,7 +49,7 @@
   },
   {
     "n": 5,
-    "status": "todo",
+    "status": "done",
     "topic": "amr-rmfs",
     "title": "Robotized and Automated Warehouse Systems: Review and Recent Developments",
     "authors": "K. Azadeh, R. de Koster, D. Roy",
@@ -109,7 +109,7 @@
   },
   {
     "n": 10,
-    "status": "todo",
+    "status": "done",
     "topic": "cartonization",
     "title": "A decision-tree framework to select optimal box-sizes for product shipments",
     "authors": "K.S. Gurumoorthy, A. Hinge",
@@ -121,7 +121,7 @@
   },
   {
     "n": 11,
-    "status": "todo",
+    "status": "done",
     "topic": "asrs-shuttle",
     "title": "A survey of literature on automated storage and retrieval systems",
     "authors": "K.J. Roodbergen, I.F.A. Vis",
@@ -169,7 +169,7 @@
   },
   {
     "n": 15,
-    "status": "todo",
+    "status": "done",
     "topic": "zone-picking",
     "title": "Determining the number of zones in a pick-and-sort order picking system",
     "authors": "R. de Koster, T. Le-Duc, N. Zaerpour",
@@ -205,7 +205,7 @@
   },
   {
     "n": 18,
-    "status": "todo",
+    "status": "done",
     "topic": "sortation-putwall",
     "title": "Manual order consolidation with put walls: the batched order bin sequencing problem",
     "authors": "N. Boysen, K. Stephan, F. Weidinger",
@@ -217,7 +217,7 @@
   },
   {
     "n": 19,
-    "status": "todo",
+    "status": "done",
     "topic": "batching",
     "title": "Order Batching in Order Picking Warehouses: A Survey of Solution Approaches",
     "authors": "S. Henn, S. Koch, G. Wäscher",
