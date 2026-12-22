@@ -169,7 +169,7 @@
   },
   {
     "n": 15,
-    "status": "todo",
+    "status": "done",
     "topic": "zone-picking",
     "title": "Determining the number of zones in a pick-and-sort order picking system",
     "authors": "R. de Koster, T. Le-Duc, N. Zaerpour",
